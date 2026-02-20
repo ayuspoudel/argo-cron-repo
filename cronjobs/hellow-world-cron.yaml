@@ -12,6 +12,6 @@ spec:
     templates:
     - name: whalesay
       container:
-        image: docker/whalesay:latest
+        image: docker.io/stefanscherer/whalesay:latest
         command: [cowsay]
         args: ["GitOps is working!"]

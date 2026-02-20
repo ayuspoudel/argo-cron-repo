@@ -8,7 +8,7 @@ spec:
   source:
     repoURL: https://github.com/ayuspoudel/argo-cron-repo.git
     targetRevision: HEAD
-    path: cron-jobs  # Argo CD will look here for manifests
+    path: cronjobs  # Argo CD will look here for manifests
   destination:
     server: https://kubernetes.default.svc
     namespace: argo   # Deploying into the namespace where argo workflows runs
